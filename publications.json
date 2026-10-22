@@ -64,7 +64,7 @@
         "code": "https://github.com/nam630/pluralistic_user_summary_public"
       }
     },
-        {
+    {
       "title": "Mitigating LLM biases toward spurious social contexts using direct preference optimization",
       "authors": [
         "Hyunji Nam",
