@@ -1,6 +1,20 @@
 {
   "publications": [
-    
+    {
+      "title": "Pigeonholing: how bad prompts hurt models, causing collapse and mistakes",
+      "authors": [
+        "Hyunji Nam",
+        "Michael Dennis",
+        "Natasha Jaques†",
+        "Minsuk Chang†"
+      ],
+      "venue": "arXiv",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/abs/2610.27307"
+      }
+    },
     {
       "title": "Pigeonholing: how bad prompts hurt models, causing collapse and mistakes",
       "authors": [
